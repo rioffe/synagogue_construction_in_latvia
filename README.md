@@ -28,9 +28,11 @@ Each translation is Latvian → target language, machine-assisted and faithful t
 
 ## Rebuilding the PDFs
 
+The PDFs are rendered with [spec2pdf.sh](https://github.com/rioffe/speccheck/blob/main/spec2pdf.sh) from the [speccheck](https://github.com/rioffe/speccheck) project — pandoc + XeLaTeX, with a table of contents, mermaid support, and clickable cross-references on by default. Install it (and its dependencies) via that repository's `install.sh --spec2pdf`, which places it at `~/.local/bin/spec2pdf.sh`.
+
 ```bash
 cd translation
-make            # rebuild all six PDFs (uses spec2pdf.sh)
+make            # rebuild all six PDFs
 make status     # show which PDFs are stale
 ```
 
