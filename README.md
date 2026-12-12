@@ -39,3 +39,26 @@ make status     # show which PDFs are stale
 ## Notes
 
 - Dreimane gives the number of Jews burned in the Great Choral Synagogue of Riga in 1941 as “approximately 400”; Angrick/Klein and the memorial site give ~300. The translations preserve the figure as printed in the original and note the discrepancy in their editorial notes.
+
+## GitHub Pages site
+
+This repository also serves a website from `docs/`:
+
+- **Site:** <https://rioffe.github.io/synagogue_construction_in_latvia/>
+- The landing page lets the reader pick one of the six translations or view
+  the original document (embedded scanned PDF). Every translation page shows
+  its table of contents in a left sidebar — on the right for the RTL
+  languages (Hebrew, Yiddish) — plus a language switcher in the header that
+  is always one click away from the other five versions.
+
+The site sources live in `site/` (`template.html5`, `style.css`, `index.md`,
+`build_site.py`). `build_site.py` renders each Markdown translation with
+pandoc into `docs/`, repairs internal anchors, and copies the appendix
+images and the original PDF so the site is fully self-contained:
+
+```bash
+python3 site/build_site.py   # requires pandoc; regenerates docs/
+```
+
+To preview locally: `cd docs && python3 -m http.server` and open
+<http://localhost:8000/>.

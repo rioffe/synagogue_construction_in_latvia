@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="$lang$" dir="$dir$">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>$if(title)$$title$ · $endif$Sinagogu celtniecība Latvijā</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="site-header">
+  <a class="site-title" href="index.html">Sinagogu celtniecība Latvijā</a>
+  <nav class="lang-switch" aria-label="Versions"><!--NAV--></nav>
+</header>
+<div class="layout">
+$if(toc)$
+<nav class="sidebar" aria-label="Table of contents">
+  <div class="sidebar-inner">
+    <h2 class="toc-heading">$if(toc-title)$$toc-title$$else$Contents$endif$</h2>
+    $toc$
+  </div>
+</nav>
+$endif$
+<main class="content">
+$body$
+</main>
+</div>
+<footer class="site-footer">
+  <p>Līva Dreimane, <i>Sinagogu celtniecība Latvijā</i> (Riga 2013) — digitized edition and translations into six languages.</p>
+</footer>
+</body>
+</html>
